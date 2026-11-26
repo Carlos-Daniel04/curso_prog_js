@@ -3,15 +3,16 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/CSS/styles.css">
         <title>Panel De Actividades</title>
     </head>
     <body>
-        <header>
+        <header class="header">
             <h1>Mi panel de actividades</h1>
         </header>
 
-        <main>
-            <section>
+        <main class="main">
+            <section class="tareas">
                 <h2>Tareas de hoy</h2>
                 <ul>
                     <li>Comprar café <span
@@ -21,9 +22,9 @@
                 </ul>
             </section>
 
-            <section>
+            <section class="nueva-tarea">
                 <h2>Nueva tarea</h2>
-                <form>
+                <form class="formulario">
                     <label for="titulo">Título de la tarea</label>
                     <input type="text" id="titulo" required maxlength="80">
 
@@ -37,13 +38,13 @@
                         <option>alta</option>
                     </select>
 
-                    <button>Crear tarea</button>
+                    <button type="submit" class="btn">Crear tarea</button>
                 </form>
             </section>
         </main>
 
-        <footer>
-            <p>Panel de actividades, hecho con HTML</p>
+        <footer class="footer">
+            <p> &copy; 2026 Panel de actividades, hecho con HTML</p>
         </footer>
     </body>
 </html>

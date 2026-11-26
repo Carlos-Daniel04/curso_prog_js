@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --color-principal: #1d4ed8;
+  --color-texto: #172033;
+  --color-borde: #cbd5e1;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--color-texto);
+  line-height: 1.5;
+  margin: 0;
+  padding: 1.5rem;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  gap: 2rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.header {
+    display: flex;
+  background-color: var(--color-principal);
+  color: white;
+  padding: 0.5rem;
+  text-align: center;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+}
+
+.tareas {
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+li {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  padding: 0.5rem;
+  border-bottom: 1px solid var(--color-borde);
+  font-size: 1.125rem;
+  /* font-weight: bold; */
+}
+
+.badge-prioridad {
+    background-color: #dbeafe;
+    color: var(--color-principal);
+    padding: 0.2rem 0.6rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.nueva-tarea {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: center;
+  border: 1px solid var(--color-borde);
+  border-radius: 0.5rem;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  gap: 1rem;
+}
+
+@media (min-width: 400px) {
+  .formulario {
+    width: 380px;
+  }
+}
+
+.formulario input[type="text"],
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-borde);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+label {
+  line-height: 1.5;
+
+  font-weight: bold;
+}
+
+.btn {
+  background-color: var(--color-principal);
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  line-height: 1.5;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #2563eb;
+  cursor: pointer;
+}
+
+.btn:focus-visible {
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
+
+.footer {
+  background-color: var(--color-principal);
+  color: white;
+  text-align: center;
+  justify-content: space-between;
+  border-radius: 0.5rem;
+  padding: 1rem;
+}
+
+@media (min-width: 600px) {
+  .main {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none;
+  }
+}

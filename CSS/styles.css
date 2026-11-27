@@ -78,7 +78,7 @@ li {
   gap: 1rem;
 }
 
-@media (min-width: 400px) {
+@media (min-width: 440px) {
   .formulario {
     width: 380px;
   }
@@ -130,7 +130,7 @@ label {
   padding: 1rem;
 }
 
-@media (min-width: 600px) {
+@media (min-width: 800px) {
   .main {
     flex-direction: row;
     justify-content: space-around;

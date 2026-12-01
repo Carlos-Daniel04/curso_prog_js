@@ -44,7 +44,7 @@ body {
 
 li {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr, 1fr));
   gap: 1rem;
   padding: 0.5rem;
   border-bottom: 1px solid var(--color-borde);
@@ -58,6 +58,31 @@ li {
     padding: 0.2rem 0.6rem;
     border-radius: 0.5rem;
     font-size: 0.875rem;
+}
+
+.borrar{
+  display: grid;  
+  grid-column-start: 2;
+  align-items: center;
+  /* justify-content: center; */
+  width: 50%;
+  background-color: #f87171;
+  color: rgb(60, 60, 60);
+  padding: 0.2rem 0.6rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+.completar{
+  display: grid; 
+  grid-column-start: 1;
+  width: 60%;
+  background-color: #81cfa5;
+  color: rgb(60, 60, 60);
+  padding: 0.2rem 0.6rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
 }
 
 .nueva-tarea {
@@ -76,6 +101,13 @@ li {
   flex-direction: column;
   width: 320px;
   gap: 1rem;
+}
+
+.aviso {
+  color: red;
+  font-size: 0.875rem;
+  margin-top: 0.5rem;
+  font-weight: bold;
 }
 
 @media (min-width: 440px) {
@@ -99,6 +131,11 @@ label {
   line-height: 1.5;
 
   font-weight: bold;
+}
+
+.hecha {
+  text-decoration: line-through;
+  color: #94b897;
 }
 
 .btn {
@@ -134,6 +171,15 @@ label {
   .main {
     flex-direction: row;
     justify-content: space-around;
+  }
+  li {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 220px));
+  }
+  .borrar{
+    width: 220px;
+  }
+  .completar{
+    width: 100%;
   }
 }
 

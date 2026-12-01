@@ -14,11 +14,12 @@
         <main class="main">
             <section class="tareas">
                 <h2>Tareas de hoy</h2>
-                <ul>
-                    <li>Comprar café <span
+                <ul class="lista-tareas">
+                    <!-- <li>Comprar café
+                        <span
                             class="badge-prioridad">alta</span></li>
                     <li>Preparar el informe <span
-                            class="badge-prioridad">media</span></li>
+                            class="badge-prioridad">media</span></li> -->
                 </ul>
             </section>
 
@@ -32,7 +33,7 @@
                     <textarea id="descripcion"></textarea>
 
                     <label for="prioridad">Prioridad</label>
-                    <select id="prioridad">
+                    <select class="prioridad">
                         <option>baja</option>
                         <option>media</option>
                         <option>alta</option>
@@ -40,11 +41,12 @@
 
                     <button type="submit" class="btn">Crear tarea</button>
                 </form>
+                <p class="aviso"></p>
             </section>
         </main>
 
         <footer class="footer">
-            <p> &copy; 2026 Panel de actividades, hecho con HTML</p>
+            <p> &copy; 2026 Panel de actividades <strong>By Carlos D. Lazala</strong></p>
         </footer>
         <script src="/JS/app.js"></script>
     </body>
